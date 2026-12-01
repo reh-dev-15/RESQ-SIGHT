@@ -1,0 +1,125 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "kind": "urban_block", "name": "Guindy Urban Sector" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[80.2190, 13.0015], [80.2266, 13.0015], [80.2266, 13.0128], [80.2190, 13.0128], [80.2190, 13.0015]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "urban_block", "name": "Saidapet Bridge Sector" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[80.2266, 13.0080], [80.2312, 13.0080], [80.2312, 13.0135], [80.2266, 13.0135], [80.2266, 13.0080]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "urban_block", "name": "Velachery North Ward 177" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[80.2266, 13.0015], [80.2328, 13.0015], [80.2328, 13.0080], [80.2266, 13.0080], [80.2266, 13.0015]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "urban_block", "name": "Adyar-Kotturpuram-Taramani Sector" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[80.2312, 13.0015], [80.2385, 13.0015], [80.2385, 13.0135], [80.2312, 13.0135], [80.2312, 13.0015]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "greenbelt", "name": "Guindy National Park & Greenbelt" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[80.2202, 13.0018], [80.2248, 13.0018], [80.2248, 13.0046], [80.2202, 13.0046], [80.2202, 13.0018]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "wetland", "name": "Velachery North Flood Marsh" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[80.2282, 13.0091], [80.2305, 13.0091], [80.2308, 13.0106], [80.2286, 13.0108], [80.2282, 13.0091]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "waterway", "name": "Adyar River Main Channel" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[80.2175, 13.0066], [80.2225, 13.0072], [80.2268, 13.0076], [80.2308, 13.0079], [80.2355, 13.0086], [80.2395, 13.0092], [80.2395, 13.0104], [80.2352, 13.0098], [80.2305, 13.0091], [80.2264, 13.0087], [80.2222, 13.0082], [80.2175, 13.0077], [80.2175, 13.0066]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "waterway", "name": "Adyar-Buckingham Feeder Canal" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[80.2310, 13.0015], [80.2317, 13.0015], [80.2319, 13.0084], [80.2323, 13.0135], [80.2316, 13.0135], [80.2312, 13.0084], [80.2310, 13.0015]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "sector_boundary", "name": "TN-NE-MONSOON-2026-04 Adyar-Velachery AOI" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[80.2215, 13.0035], [80.2355, 13.0035], [80.2355, 13.0135], [80.2215, 13.0135], [80.2215, 13.0035]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "corridor_road", "road_class": "arterial", "name": "Anna Salai / GST Arterial" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[80.2190, 13.0032], [80.2251, 13.0059], [80.2274, 13.0075], [80.2295, 13.0097], [80.2311, 13.0117], [80.2355, 13.0145]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "corridor_road", "road_class": "arterial", "name": "Guindy-Taramani Ring Corridor" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[80.2215, 13.0048], [80.2251, 13.0059], [80.2291, 13.0055], [80.2319, 13.0064], [80.2375, 13.0069]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "corridor_road", "road_class": "arterial", "name": "Sardar Patel / Velachery Bypass" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[80.2251, 13.0059], [80.2253, 13.0087], [80.2257, 13.0112], [80.2275, 13.0111], [80.2311, 13.0117], [80.2365, 13.0115]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "corridor_road", "road_class": "secondary", "name": "Velachery Main - Saidapet Link" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[80.2291, 13.0020], [80.2291, 13.0055], [80.2274, 13.0075], [80.2253, 13.0087]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "corridor_road", "road_class": "secondary", "name": "Adyar Canal & Bund Approach" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[80.2295, 13.0097], [80.2312, 13.0085], [80.2319, 13.0064]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "corridor_road", "road_class": "secondary", "name": "Kotturpuram Canal Connector" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[80.2275, 13.0111], [80.2295, 13.0097], [80.2311, 13.0117], [80.2312, 13.0085]]
+      }
+    }
+  ]
+}

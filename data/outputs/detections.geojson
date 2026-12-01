@@ -1,0 +1,518 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "FRAME-0015-D01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2261666,
+          13.006743
+        ]
+      },
+      "properties": {
+        "detection_id": "FRAME-0015-D01",
+        "frame_id": "FRAME-0015",
+        "timestamp_iso": "2026-11-30T14:05:12Z",
+        "class": "person",
+        "confidence": 0.91,
+        "bbox_xyxy": [
+          880.0,
+          520.0,
+          925.0,
+          585.0
+        ],
+        "confidence_radius_95_m": 5.17,
+        "uncertainty_tier": "LOW",
+        "source_type": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FRAME-0015-D02",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2262113,
+          13.0067388
+        ]
+      },
+      "properties": {
+        "detection_id": "FRAME-0015-D02",
+        "frame_id": "FRAME-0015",
+        "timestamp_iso": "2026-11-30T14:05:12Z",
+        "class": "person",
+        "confidence": 0.87,
+        "bbox_xyxy": [
+          940.0,
+          510.0,
+          982.0,
+          575.0
+        ],
+        "confidence_radius_95_m": 5.167,
+        "uncertainty_tier": "LOW",
+        "source_type": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FRAME-0015-D03",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2262092,
+          13.0067201
+        ]
+      },
+      "properties": {
+        "detection_id": "FRAME-0015-D03",
+        "frame_id": "FRAME-0015",
+        "timestamp_iso": "2026-11-30T14:05:12Z",
+        "class": "flooded_area",
+        "confidence": 0.94,
+        "bbox_xyxy": [
+          720.0,
+          440.0,
+          1210.0,
+          760.0
+        ],
+        "confidence_radius_95_m": 5.164,
+        "uncertainty_tier": "LOW",
+        "source_type": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FRAME-0015-D04",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.22639,
+          13.0066797
+        ]
+      },
+      "properties": {
+        "detection_id": "FRAME-0015-D04",
+        "frame_id": "FRAME-0015",
+        "timestamp_iso": "2026-11-30T14:05:12Z",
+        "class": "damaged_building",
+        "confidence": 0.89,
+        "bbox_xyxy": [
+          1080.0,
+          380.0,
+          1340.0,
+          590.0
+        ],
+        "confidence_radius_95_m": 5.239,
+        "uncertainty_tier": "LOW",
+        "source_type": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FRAME-0030-D01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2282797,
+          13.0088155
+        ]
+      },
+      "properties": {
+        "detection_id": "FRAME-0030-D01",
+        "frame_id": "FRAME-0030",
+        "timestamp_iso": "2026-11-30T14:05:27Z",
+        "class": "vehicle",
+        "confidence": 0.93,
+        "bbox_xyxy": [
+          610.0,
+          490.0,
+          725.0,
+          570.0
+        ],
+        "confidence_radius_95_m": 5.387,
+        "uncertainty_tier": "LOW",
+        "source_type": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FRAME-0030-D02",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2284379,
+          13.0086349
+        ]
+      },
+      "properties": {
+        "detection_id": "FRAME-0030-D02",
+        "frame_id": "FRAME-0030",
+        "timestamp_iso": "2026-11-30T14:05:27Z",
+        "class": "damaged_building",
+        "confidence": 0.92,
+        "bbox_xyxy": [
+          810.0,
+          340.0,
+          1120.0,
+          610.0
+        ],
+        "confidence_radius_95_m": 5.265,
+        "uncertainty_tier": "LOW",
+        "source_type": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FRAME-0030-D03",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2285619,
+          13.008516
+        ]
+      },
+      "properties": {
+        "detection_id": "FRAME-0030-D03",
+        "frame_id": "FRAME-0030",
+        "timestamp_iso": "2026-11-30T14:05:27Z",
+        "class": "person",
+        "confidence": 0.85,
+        "bbox_xyxy": [
+          1160.0,
+          560.0,
+          1200.0,
+          620.0
+        ],
+        "confidence_radius_95_m": 5.327,
+        "uncertainty_tier": "LOW",
+        "source_type": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FRAME-0030-D04",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2283303,
+          13.0087607
+        ]
+      },
+      "properties": {
+        "detection_id": "FRAME-0030-D04",
+        "frame_id": "FRAME-0030",
+        "timestamp_iso": "2026-11-30T14:05:27Z",
+        "class": "flooded_area",
+        "confidence": 0.9,
+        "bbox_xyxy": [
+          540.0,
+          420.0,
+          980.0,
+          740.0
+        ],
+        "confidence_radius_95_m": 5.324,
+        "uncertainty_tier": "LOW",
+        "source_type": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FRAME-0045-D01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.227765,
+          13.0114117
+        ]
+      },
+      "properties": {
+        "detection_id": "FRAME-0045-D01",
+        "frame_id": "FRAME-0045",
+        "timestamp_iso": "2026-11-30T14:05:42Z",
+        "class": "building",
+        "confidence": 0.95,
+        "bbox_xyxy": [
+          420.0,
+          310.0,
+          690.0,
+          560.0
+        ],
+        "confidence_radius_95_m": 5.286,
+        "uncertainty_tier": "LOW",
+        "source_type": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FRAME-0045-D02",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2274109,
+          13.0116014
+        ]
+      },
+      "properties": {
+        "detection_id": "FRAME-0045-D02",
+        "frame_id": "FRAME-0045",
+        "timestamp_iso": "2026-11-30T14:05:42Z",
+        "class": "damaged_building",
+        "confidence": 0.86,
+        "bbox_xyxy": [
+          960.0,
+          450.0,
+          1240.0,
+          690.0
+        ],
+        "confidence_radius_95_m": 5.12,
+        "uncertainty_tier": "LOW",
+        "source_type": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FRAME-0045-D03",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2274728,
+          13.0116388
+        ]
+      },
+      "properties": {
+        "detection_id": "FRAME-0045-D03",
+        "frame_id": "FRAME-0045",
+        "timestamp_iso": "2026-11-30T14:05:42Z",
+        "class": "person",
+        "confidence": 0.88,
+        "bbox_xyxy": [
+          1010.0,
+          700.0,
+          1052.0,
+          765.0
+        ],
+        "confidence_radius_95_m": 5.119,
+        "uncertainty_tier": "LOW",
+        "source_type": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FRAME-0045-D04",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2272323,
+          13.0115912
+        ]
+      },
+      "properties": {
+        "detection_id": "FRAME-0045-D04",
+        "frame_id": "FRAME-0045",
+        "timestamp_iso": "2026-11-30T14:05:42Z",
+        "class": "vehicle",
+        "confidence": 0.84,
+        "bbox_xyxy": [
+          1280.0,
+          520.0,
+          1390.0,
+          610.0
+        ],
+        "confidence_radius_95_m": 5.25,
+        "uncertainty_tier": "LOW",
+        "source_type": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FRAME-0060-D01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2313603,
+          13.0084209
+        ]
+      },
+      "properties": {
+        "detection_id": "FRAME-0060-D01",
+        "frame_id": "FRAME-0060",
+        "timestamp_iso": "2026-11-30T14:05:57Z",
+        "class": "flooded_area",
+        "confidence": 0.96,
+        "bbox_xyxy": [
+          650.0,
+          380.0,
+          1320.0,
+          820.0
+        ],
+        "confidence_radius_95_m": 5.413,
+        "uncertainty_tier": "LOW",
+        "source_type": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FRAME-0060-D02",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2313516,
+          13.008578
+        ]
+      },
+      "properties": {
+        "detection_id": "FRAME-0060-D02",
+        "frame_id": "FRAME-0060",
+        "timestamp_iso": "2026-11-30T14:05:57Z",
+        "class": "person",
+        "confidence": 0.9,
+        "bbox_xyxy": [
+          790.0,
+          610.0,
+          835.0,
+          675.0
+        ],
+        "confidence_radius_95_m": 5.405,
+        "uncertainty_tier": "LOW",
+        "source_type": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FRAME-0060-D03",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2313391,
+          13.0085336
+        ]
+      },
+      "properties": {
+        "detection_id": "FRAME-0060-D03",
+        "frame_id": "FRAME-0060",
+        "timestamp_iso": "2026-11-30T14:05:57Z",
+        "class": "person",
+        "confidence": 0.89,
+        "bbox_xyxy": [
+          845.0,
+          605.0,
+          890.0,
+          670.0
+        ],
+        "confidence_radius_95_m": 5.387,
+        "uncertainty_tier": "LOW",
+        "source_type": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "FRAME-0060-D04",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2313119,
+          13.008491
+        ]
+      },
+      "properties": {
+        "detection_id": "FRAME-0060-D04",
+        "frame_id": "FRAME-0060",
+        "timestamp_iso": "2026-11-30T14:05:57Z",
+        "class": "person",
+        "confidence": 0.84,
+        "bbox_xyxy": [
+          905.0,
+          618.0,
+          948.0,
+          682.0
+        ],
+        "confidence_radius_95_m": 5.371,
+        "uncertainty_tier": "LOW",
+        "source_type": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SAT-TILE-W4-CHG",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2284,
+          13.0086
+        ]
+      },
+      "properties": {
+        "detection_id": "SAT-TILE-W4-CHG",
+        "frame_id": "SAT-TILE-W4",
+        "timestamp_iso": "2026-11-30T14:00:00Z",
+        "class": "flooded_area",
+        "confidence": 0.83,
+        "bbox_xyxy": [
+          0.0,
+          0.0,
+          512.0,
+          512.0
+        ],
+        "confidence_radius_95_m": 17.0,
+        "uncertainty_tier": "MODERATE",
+        "source_type": "satellite_sar_optical"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SAT-TILE-C2-CHG",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2262,
+          13.0067
+        ]
+      },
+      "properties": {
+        "detection_id": "SAT-TILE-C2-CHG",
+        "frame_id": "SAT-TILE-C2",
+        "timestamp_iso": "2026-11-30T14:00:00Z",
+        "class": "damaged_building",
+        "confidence": 0.7066,
+        "bbox_xyxy": [
+          0.0,
+          0.0,
+          512.0,
+          512.0
+        ],
+        "confidence_radius_95_m": 14.0,
+        "uncertainty_tier": "MODERATE",
+        "source_type": "satellite_change"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SAT-TILE-E1-CHG",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2312,
+          13.0085
+        ]
+      },
+      "properties": {
+        "detection_id": "SAT-TILE-E1-CHG",
+        "frame_id": "SAT-TILE-E1",
+        "timestamp_iso": "2026-11-30T14:00:00Z",
+        "class": "flooded_area",
+        "confidence": 0.8623,
+        "bbox_xyxy": [
+          0.0,
+          0.0,
+          512.0,
+          512.0
+        ],
+        "confidence_radius_95_m": 19.0,
+        "uncertainty_tier": "MODERATE",
+        "source_type": "satellite_sar_optical"
+      }
+    }
+  ]
+}

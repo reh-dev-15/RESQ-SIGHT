@@ -1,0 +1,6 @@
+{
+  "name": "ResQ-Sight",
+  "description": "Multi-agent AI system for disaster assessment, uncertainty-aware UAV georeferencing, hazard-aware routing, and explainable emergency response planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

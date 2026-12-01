@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ResQ-Sight — Disaster Assessment &amp; Response Planning</title>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      crossorigin=""
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="topbar" role="banner">
+      <div class="brand">ResQ-Sight</div>
+      <nav aria-label="Primary sections" class="topnav">
+        <a href="#map-section">Tactical Map</a>
+        <a href="#priority-section">Priority &amp; Explainability</a>
+        <a href="#dispatch-section">Dispatches &amp; Alerts</a>
+        <a href="#audit-section">Audit &amp; Accuracy</a>
+      </nav>
+      <div class="topbar-actions">
+        <button id="contrast-toggle" type="button" class="btn-secondary" aria-pressed="false">
+          High Contrast
+        </button>
+      </div>
+    </header>
+
+    <main id="main-content" class="container">
+      <div id="live-status" class="sr-only" aria-live="polite"></div>
+
+      <section class="sim-bar" aria-label="What-If Simulation Controls">
+        <div class="control-group">
+          <label for="teams-slider">Available Response Units: <strong id="teams-value">6</strong></label>
+          <input id="teams-slider" type="range" min="1" max="6" value="6" />
+        </div>
+        <div class="control-group">
+          <label for="edge-toggle">
+            <input id="edge-toggle" type="checkbox" /> Edge / Jetson Mode (YOLO Nano)
+          </label>
+        </div>
+        <div class="control-group">
+          <label for="lang-select">Alert Language:</label>
+          <select id="lang-select" aria-label="Field alert language">
+            <option value="en">English (EN)</option>
+            <option value="ta">Tamil (TA)</option>
+            <option value="hi">Hindi (HI)</option>
+            <option value="es">Spanish (ES)</option>
+          </select>
+        </div>
+        <button id="run-sim-btn" type="button" class="btn-primary">Run Simulation</button>
+      </section>
+
+      <section id="map-section" class="grid-two" aria-labelledby="map-heading">
+        <div class="panel">
+          <div class="panel-head">
+            <h1 id="map-heading">Disaster Map &amp; Uncertainty Radii</h1>
+            <span id="telemetry-line" class="meta-line">Loading telemetry...</span>
+          </div>
+          <div id="leaflet-map" class="map-box" role="region" aria-label="Interactive disaster map with detections and routes" tabindex="0"></div>
+        </div>
+
+        <aside id="priority-section" class="panel" aria-labelledby="why-heading">
+          <h2 id="why-heading">Priority Ranking &amp; Why This Zone?</h2>
+          <ul id="priority-list" class="priority-list" role="listbox" aria-label="Prioritized disaster zones"></ul>
+          <div id="why-panel" class="why-box" aria-live="polite"></div>
+        </aside>
+      </section>
+
+      <section id="dispatch-section" class="grid-two" aria-labelledby="dispatch-heading">
+        <div class="panel">
+          <h2 id="dispatch-heading">Resource Assignments &amp; Commander Loop</h2>
+          <div id="dispatch-list" class="stack-list"></div>
+        </div>
+        <div class="panel" aria-labelledby="alerts-heading">
+          <h2 id="alerts-heading">Multilingual SMS Field Alerts</h2>
+          <div id="alerts-list" class="stack-list"></div>
+          <h3 class="subhead">Annotated UAV Frame Preview</h3>
+          <div id="annotated-frame-box" class="frame-box"></div>
+        </div>
+      </section>
+
+      <section id="audit-section" class="grid-two" aria-labelledby="audit-heading">
+        <div class="panel">
+          <h2 id="audit-heading">Multi-Agent Audit Trail</h2>
+          <ol id="audit-list" class="audit-list"></ol>
+        </div>
+        <div class="panel" aria-labelledby="accuracy-heading">
+          <h2 id="accuracy-heading">Georeferencing Accuracy vs 10 m Target</h2>
+          <p id="accuracy-summary" class="meta-line"></p>
+          <div id="accuracy-chart" class="chart-box"></div>
+        </div>
+      </section>
+
+      <section class="panel" aria-labelledby="table-heading">
+        <h2 id="table-heading">Accessible Text-Table Alternative (Detections &amp; Uncertainty)</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">ID</th>
+                <th scope="col">Class</th>
+                <th scope="col">Confidence</th>
+                <th scope="col">Latitude</th>
+                <th scope="col">Longitude</th>
+                <th scope="col">95% Radius (m)</th>
+                <th scope="col">Source</th>
+              </tr>
+            </thead>
+            <tbody id="detections-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+      ResQ-Sight Multi-Agent Disaster Response System · Deterministic Rule-Based Engine + Optional Gemini Enrichment
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+    <script src="/app.js"></script>
+  </body>
+</html>

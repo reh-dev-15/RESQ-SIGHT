@@ -1,0 +1,584 @@
+{
+  "incident_id": "TN-NE-MONSOON-2026-04",
+  "incident_name": "Tamil Nadu \u2014 Chennai Adyar\u2013Velachery Flood Corridor",
+  "region_center": [
+    13.0085,
+    80.2285
+  ],
+  "hours_since_onset": 4.5,
+  "camera_intrinsics": {
+    "image_width_px": 1920,
+    "image_height_px": 1080,
+    "focal_length_mm": 24.0,
+    "sensor_width_mm": 36.0,
+    "sensor_height_mm": 20.25
+  },
+  "uav_frames": [
+    {
+      "frame_id": "FRAME-0015",
+      "timestamp_iso": "2026-11-30T14:05:12Z",
+      "pose": {
+        "latitude": 13.0067,
+        "longitude": 80.2262,
+        "altitude_agl_m": 105.0,
+        "yaw_deg": 15.0,
+        "pitch_deg": -86.0,
+        "roll_deg": 0.2
+      },
+      "raw_detections": [
+        {
+          "class_name": "person",
+          "confidence": 0.91,
+          "bbox_xyxy": [
+            880,
+            520,
+            925,
+            585
+          ]
+        },
+        {
+          "class_name": "person",
+          "confidence": 0.87,
+          "bbox_xyxy": [
+            940,
+            510,
+            982,
+            575
+          ]
+        },
+        {
+          "class_name": "flooded_area",
+          "confidence": 0.94,
+          "bbox_xyxy": [
+            720,
+            440,
+            1210,
+            760
+          ]
+        },
+        {
+          "class_name": "damaged_building",
+          "confidence": 0.89,
+          "bbox_xyxy": [
+            1080,
+            380,
+            1340,
+            590
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": "FRAME-0030",
+      "timestamp_iso": "2026-11-30T14:05:27Z",
+      "pose": {
+        "latitude": 13.0086,
+        "longitude": 80.2284,
+        "altitude_agl_m": 112.0,
+        "yaw_deg": 42.0,
+        "pitch_deg": -84.0,
+        "roll_deg": -0.3
+      },
+      "raw_detections": [
+        {
+          "class_name": "vehicle",
+          "confidence": 0.93,
+          "bbox_xyxy": [
+            610,
+            490,
+            725,
+            570
+          ]
+        },
+        {
+          "class_name": "damaged_building",
+          "confidence": 0.92,
+          "bbox_xyxy": [
+            810,
+            340,
+            1120,
+            610
+          ]
+        },
+        {
+          "class_name": "person",
+          "confidence": 0.85,
+          "bbox_xyxy": [
+            1160,
+            560,
+            1200,
+            620
+          ]
+        },
+        {
+          "class_name": "flooded_area",
+          "confidence": 0.9,
+          "bbox_xyxy": [
+            540,
+            420,
+            980,
+            740
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": "FRAME-0045",
+      "timestamp_iso": "2026-11-30T14:05:42Z",
+      "pose": {
+        "latitude": 13.01155,
+        "longitude": 80.2275,
+        "altitude_agl_m": 100.0,
+        "yaw_deg": 195.0,
+        "pitch_deg": -85.0,
+        "roll_deg": 0.3
+      },
+      "raw_detections": [
+        {
+          "class_name": "building",
+          "confidence": 0.95,
+          "bbox_xyxy": [
+            420,
+            310,
+            690,
+            560
+          ]
+        },
+        {
+          "class_name": "damaged_building",
+          "confidence": 0.86,
+          "bbox_xyxy": [
+            960,
+            450,
+            1240,
+            690
+          ]
+        },
+        {
+          "class_name": "person",
+          "confidence": 0.88,
+          "bbox_xyxy": [
+            1010,
+            700,
+            1052,
+            765
+          ]
+        },
+        {
+          "class_name": "vehicle",
+          "confidence": 0.84,
+          "bbox_xyxy": [
+            1280,
+            520,
+            1390,
+            610
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": "FRAME-0060",
+      "timestamp_iso": "2026-11-30T14:05:57Z",
+      "pose": {
+        "latitude": 13.0085,
+        "longitude": 80.2312,
+        "altitude_agl_m": 118.0,
+        "yaw_deg": 110.0,
+        "pitch_deg": -78.0,
+        "roll_deg": 0.6
+      },
+      "raw_detections": [
+        {
+          "class_name": "flooded_area",
+          "confidence": 0.96,
+          "bbox_xyxy": [
+            650,
+            380,
+            1320,
+            820
+          ]
+        },
+        {
+          "class_name": "person",
+          "confidence": 0.9,
+          "bbox_xyxy": [
+            790,
+            610,
+            835,
+            675
+          ]
+        },
+        {
+          "class_name": "person",
+          "confidence": 0.89,
+          "bbox_xyxy": [
+            845,
+            605,
+            890,
+            670
+          ]
+        },
+        {
+          "class_name": "person",
+          "confidence": 0.84,
+          "bbox_xyxy": [
+            905,
+            618,
+            948,
+            682
+          ]
+        }
+      ]
+    }
+  ],
+  "satellite_tiles": [
+    {
+      "tile_id": "SAT-TILE-W4",
+      "zone_id": "ZONE-W4",
+      "center_lat": 13.0086,
+      "center_lon": 80.2284,
+      "radius_m": 85.0,
+      "pre_mean_rgb": [
+        122,
+        134,
+        118
+      ],
+      "post_mean_rgb": [
+        68,
+        96,
+        138
+      ],
+      "structural_change_ratio": 0.68,
+      "water_index_delta": 0.54,
+      "pre_vv_db": -11.4,
+      "post_vv_db": -17.8
+    },
+    {
+      "tile_id": "SAT-TILE-C2",
+      "zone_id": "ZONE-C2",
+      "center_lat": 13.0067,
+      "center_lon": 80.2262,
+      "radius_m": 70.0,
+      "pre_mean_rgb": [
+        138,
+        132,
+        126
+      ],
+      "post_mean_rgb": [
+        96,
+        98,
+        116
+      ],
+      "structural_change_ratio": 0.44,
+      "water_index_delta": 0.31,
+      "pre_vv_db": -9.8,
+      "post_vv_db": -12.6
+    },
+    {
+      "tile_id": "SAT-TILE-E1",
+      "zone_id": "ZONE-E1",
+      "center_lat": 13.0085,
+      "center_lon": 80.2312,
+      "radius_m": 95.0,
+      "pre_mean_rgb": [
+        116,
+        128,
+        110
+      ],
+      "post_mean_rgb": [
+        54,
+        88,
+        142
+      ],
+      "structural_change_ratio": 0.77,
+      "water_index_delta": 0.66,
+      "pre_vv_db": -10.9,
+      "post_vv_db": -19.2
+    }
+  ],
+  "zones": [
+    {
+      "zone_id": "ZONE-W4",
+      "name": "Velachery North Marsh & Ward 177",
+      "center_lat": 13.0097,
+      "center_lon": 80.2295,
+      "nearest_node_id": "N4",
+      "population_exposed": 640,
+      "vulnerability_index": 1.32,
+      "vulnerability_notes": "Low-lying residential streets, senior care home, cyclone relief school nearby"
+    },
+    {
+      "zone_id": "ZONE-E1",
+      "name": "Adyar Canal & Kotturpuram Bund",
+      "center_lat": 13.0085,
+      "center_lon": 80.2312,
+      "nearest_node_id": "N7",
+      "population_exposed": 510,
+      "vulnerability_index": 1.24,
+      "vulnerability_notes": "Cut off by Adyar canal breach; drinking water pumping station at risk"
+    },
+    {
+      "zone_id": "ZONE-C2",
+      "name": "Saidapet Bridge & Market Approach",
+      "center_lat": 13.0075,
+      "center_lon": 80.2274,
+      "nearest_node_id": "N2",
+      "population_exposed": 380,
+      "vulnerability_index": 1.08,
+      "vulnerability_notes": "Dense commercial arterial adjacent to Guindy Hospital junction"
+    },
+    {
+      "zone_id": "ZONE-N1",
+      "name": "Guindy Elevated Relief Sector",
+      "center_lat": 13.0111,
+      "center_lon": 80.2275,
+      "nearest_node_id": "N5",
+      "population_exposed": 190,
+      "vulnerability_index": 0.92,
+      "vulnerability_notes": "Elevated ground; minor roof damage, arterial road clear"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_id": "FAC-HOSP-1",
+      "name": "Guindy District General Hospital",
+      "facility_type": "hospital",
+      "latitude": 13.0059,
+      "longitude": 80.2251,
+      "nearest_node_id": "N1",
+      "capacity": 220
+    },
+    {
+      "facility_id": "FAC-SHELTER-1",
+      "name": "Velachery Cyclone Relief Shelter",
+      "facility_type": "shelter",
+      "latitude": 13.0112,
+      "longitude": 80.2257,
+      "nearest_node_id": "N6",
+      "capacity": 450
+    },
+    {
+      "facility_id": "FAC-DEPOT-1",
+      "name": "TNSDMA Adyar Forward Relief Depot",
+      "facility_type": "depot",
+      "latitude": 13.0055,
+      "longitude": 80.2291,
+      "nearest_node_id": "N8",
+      "capacity": 800
+    }
+  ],
+  "resources": [
+    {
+      "resource_id": "RES-SUP-01",
+      "name": "Emergency Supply & Water Convoy",
+      "resource_type": "supply_truck",
+      "base_node_id": "N8",
+      "speed_kmh": 34.0,
+      "capacity_people": 250
+    },
+    {
+      "resource_id": "RES-MED-01",
+      "name": "Rapid Medical & Triage Team 1",
+      "resource_type": "medical_team",
+      "base_node_id": "N1",
+      "speed_kmh": 36.0,
+      "capacity_people": 40
+    },
+    {
+      "resource_id": "RES-BOAT-01",
+      "name": "Swift-Water Rescue Boat Alpha",
+      "resource_type": "boat",
+      "base_node_id": "N8",
+      "speed_kmh": 28.0,
+      "capacity_people": 14
+    },
+    {
+      "resource_id": "RES-AMB-01",
+      "name": "ALS Trauma Ambulance 1",
+      "resource_type": "ambulance",
+      "base_node_id": "N1",
+      "speed_kmh": 42.0,
+      "capacity_people": 4
+    },
+    {
+      "resource_id": "RES-AMB-02",
+      "name": "ALS Trauma Ambulance 2",
+      "resource_type": "ambulance",
+      "base_node_id": "N1",
+      "speed_kmh": 42.0,
+      "capacity_people": 4
+    },
+    {
+      "resource_id": "RES-BOAT-02",
+      "name": "Inflatable Rescue Boat Bravo",
+      "resource_type": "boat",
+      "base_node_id": "N8",
+      "speed_kmh": 25.0,
+      "capacity_people": 10
+    }
+  ],
+  "road_network": {
+    "nodes": [
+      {
+        "node_id": "N1",
+        "name": "Guindy Hospital Junction",
+        "lat": 13.0059,
+        "lon": 80.2251
+      },
+      {
+        "node_id": "N2",
+        "name": "Saidapet Bridge West",
+        "lat": 13.0075,
+        "lon": 80.2274
+      },
+      {
+        "node_id": "N3",
+        "name": "Little Mount Bypass Gate",
+        "lat": 13.0087,
+        "lon": 80.2253
+      },
+      {
+        "node_id": "N4",
+        "name": "Velachery Marsh Crossroad",
+        "lat": 13.0097,
+        "lon": 80.2295
+      },
+      {
+        "node_id": "N5",
+        "name": "Guindy Relief Plaza",
+        "lat": 13.0111,
+        "lon": 80.2275
+      },
+      {
+        "node_id": "N6",
+        "name": "Velachery Shelter Rd",
+        "lat": 13.0112,
+        "lon": 80.2257
+      },
+      {
+        "node_id": "N7",
+        "name": "Adyar Canal Bund East",
+        "lat": 13.0085,
+        "lon": 80.2312
+      },
+      {
+        "node_id": "N8",
+        "name": "TNSDMA South Depot",
+        "lat": 13.0055,
+        "lon": 80.2291
+      },
+      {
+        "node_id": "N9",
+        "name": "Taramani Ring South-East",
+        "lat": 13.0064,
+        "lon": 80.2319
+      },
+      {
+        "node_id": "N10",
+        "name": "Kotturpuram Ridge Link",
+        "lat": 13.0117,
+        "lon": 80.2311
+      }
+    ],
+    "edges": [
+      {
+        "edge_id": "E1",
+        "u": "N1",
+        "v": "N2",
+        "road_name": "Anna Salai Hospital Ave",
+        "road_type": "arterial"
+      },
+      {
+        "edge_id": "E2",
+        "u": "N1",
+        "v": "N3",
+        "road_name": "Little Mount Bypass",
+        "road_type": "secondary"
+      },
+      {
+        "edge_id": "E3",
+        "u": "N1",
+        "v": "N8",
+        "road_name": "Guindy-Taramani Ring Rd",
+        "road_type": "arterial"
+      },
+      {
+        "edge_id": "E4",
+        "u": "N2",
+        "v": "N4",
+        "road_name": "Velachery Causeway",
+        "road_type": "arterial"
+      },
+      {
+        "edge_id": "E5",
+        "u": "N2",
+        "v": "N3",
+        "road_name": "Old Saidapet Link",
+        "road_type": "local"
+      },
+      {
+        "edge_id": "E6",
+        "u": "N3",
+        "v": "N6",
+        "road_name": "Shelter Ridge Road",
+        "road_type": "secondary"
+      },
+      {
+        "edge_id": "E7",
+        "u": "N6",
+        "v": "N5",
+        "road_name": "North Guindy Avenue",
+        "road_type": "secondary"
+      },
+      {
+        "edge_id": "E8",
+        "u": "N5",
+        "v": "N4",
+        "road_name": "School Lane North",
+        "road_type": "local"
+      },
+      {
+        "edge_id": "E9",
+        "u": "N5",
+        "v": "N10",
+        "road_name": "Sardar Patel Highland Link",
+        "road_type": "secondary"
+      },
+      {
+        "edge_id": "E10",
+        "u": "N4",
+        "v": "N7",
+        "road_name": "Adyar Canal Bridge East",
+        "road_type": "local"
+      },
+      {
+        "edge_id": "E11",
+        "u": "N10",
+        "v": "N7",
+        "road_name": "Kotturpuram-Canal Road",
+        "road_type": "secondary"
+      },
+      {
+        "edge_id": "E12",
+        "u": "N8",
+        "v": "N9",
+        "road_name": "Taramani Link Blvd",
+        "road_type": "arterial"
+      },
+      {
+        "edge_id": "E13",
+        "u": "N9",
+        "v": "N7",
+        "road_name": "Adyar Bund East Approach",
+        "road_type": "secondary"
+      },
+      {
+        "edge_id": "E14",
+        "u": "N8",
+        "v": "N2",
+        "road_name": "Velachery Market Connector",
+        "road_type": "secondary"
+      }
+    ]
+  }
+}

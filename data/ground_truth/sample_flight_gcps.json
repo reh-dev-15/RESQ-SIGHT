@@ -1,0 +1,205 @@
+{
+  "flight_id": "RESQ-FLIGHT-TAMILNADU-01",
+  "description": "Synthetic post-cyclone flood corridor survey in Chennai, Tamil Nadu with surveyed Ground Control Points",
+  "camera_intrinsics": {
+    "image_width_px": 1920,
+    "image_height_px": 1080,
+    "focal_length_mm": 24.0,
+    "sensor_width_mm": 36.0,
+    "sensor_height_mm": 20.25
+  },
+  "observations": [
+    {
+      "gcp_id": "GCP-01",
+      "label": "Guindy Hospital Helipad",
+      "pixel_u": 960,
+      "pixel_v": 540,
+      "uav_pose": {
+        "latitude": 13.0067982,
+        "longitude": 80.2268977,
+        "altitude_agl_m": 99.89,
+        "yaw_deg": 0.421,
+        "pitch_deg": -90.0,
+        "roll_deg": -0.674
+      },
+      "true_latitude": 13.0068,
+      "true_longitude": 80.2268999
+    },
+    {
+      "gcp_id": "GCP-02",
+      "label": "Saidapet Bridge Pier North",
+      "pixel_u": 1280,
+      "pixel_v": 420,
+      "uav_pose": {
+        "latitude": 13.0075042,
+        "longitude": 80.2277964,
+        "altitude_agl_m": 104.78,
+        "yaw_deg": 25.07,
+        "pitch_deg": -84.895,
+        "roll_deg": 1.524
+      },
+      "true_latitude": 13.0075512,
+      "true_longitude": 80.2280961
+    },
+    {
+      "gcp_id": "GCP-03",
+      "label": "Velachery School Shelter",
+      "pixel_u": 640,
+      "pixel_v": 680,
+      "uav_pose": {
+        "latitude": 13.0084083,
+        "longitude": 80.2287015,
+        "altitude_agl_m": 109.26,
+        "yaw_deg": 44.391,
+        "pitch_deg": -79.889,
+        "roll_deg": -0.91
+      },
+      "true_latitude": 13.0086145,
+      "true_longitude": 80.2285663
+    },
+    {
+      "gcp_id": "GCP-04",
+      "label": "Taramani Substation Gate",
+      "pixel_u": 1450,
+      "pixel_v": 720,
+      "uav_pose": {
+        "latitude": 13.0093005,
+        "longitude": 80.2298986,
+        "altitude_agl_m": 95.53,
+        "yaw_deg": 89.128,
+        "pitch_deg": -75.141,
+        "roll_deg": 0.721
+      },
+      "true_latitude": 13.0089734,
+      "true_longitude": 80.2300045
+    },
+    {
+      "gcp_id": "GCP-05",
+      "label": "OMR Overpass Ramp",
+      "pixel_u": 480,
+      "pixel_v": 390,
+      "uav_pose": {
+        "latitude": 13.010311,
+        "longitude": 80.2306968,
+        "altitude_agl_m": 115.38,
+        "yaw_deg": 120.149,
+        "pitch_deg": -69.648,
+        "roll_deg": -1.301
+      },
+      "true_latitude": 13.0104183,
+      "true_longitude": 80.2313768
+    },
+    {
+      "gcp_id": "GCP-06",
+      "label": "Flooded Velachery Crossroad",
+      "pixel_u": 1100,
+      "pixel_v": 600,
+      "uav_pose": {
+        "latitude": 13.0115071,
+        "longitude": 80.2294798,
+        "altitude_agl_m": 117.38,
+        "yaw_deg": 179.636,
+        "pitch_deg": -65.412,
+        "roll_deg": 1.594
+      },
+      "true_latitude": 13.0110576,
+      "true_longitude": 80.22937
+    },
+    {
+      "gcp_id": "GCP-07",
+      "label": "TNSDMA Relief Depot Courtyard",
+      "pixel_u": 820,
+      "pixel_v": 510,
+      "uav_pose": {
+        "latitude": 13.0109084,
+        "longitude": 80.2275837,
+        "altitude_agl_m": 100.85,
+        "yaw_deg": 214.399,
+        "pitch_deg": -88.039,
+        "roll_deg": 0.068
+      },
+      "true_latitude": 13.0107997,
+      "true_longitude": 80.227651
+    },
+    {
+      "gcp_id": "GCP-08",
+      "label": "Adyar Canal Culvert Breach",
+      "pixel_u": 1520,
+      "pixel_v": 480,
+      "uav_pose": {
+        "latitude": 13.0098014,
+        "longitude": 80.2262109,
+        "altitude_agl_m": 90.64,
+        "yaw_deg": 270.21,
+        "pitch_deg": -59.708,
+        "roll_deg": -0.785
+      },
+      "true_latitude": 13.0102235,
+      "true_longitude": 80.2256592
+    },
+    {
+      "gcp_id": "GCP-09",
+      "label": "Guindy Telecom Tower Base",
+      "pixel_u": 740,
+      "pixel_v": 820,
+      "uav_pose": {
+        "latitude": 13.0082921,
+        "longitude": 80.2251904,
+        "altitude_agl_m": 109.53,
+        "yaw_deg": 310.3,
+        "pitch_deg": -72.113,
+        "roll_deg": 1.651
+      },
+      "true_latitude": 13.0082342,
+      "true_longitude": 80.2250098
+    },
+    {
+      "gcp_id": "GCP-10",
+      "label": "Ambulance Staging Lot",
+      "pixel_u": 990,
+      "pixel_v": 460,
+      "uav_pose": {
+        "latitude": 13.0071897,
+        "longitude": 80.2257853,
+        "altitude_agl_m": 105.77,
+        "yaw_deg": 340.853,
+        "pitch_deg": -81.772,
+        "roll_deg": -0.024
+      },
+      "true_latitude": 13.0073904,
+      "true_longitude": 80.2257529
+    },
+    {
+      "gcp_id": "GCP-11",
+      "label": "Adyar Bund Marker",
+      "pixel_u": 1360,
+      "pixel_v": 640,
+      "uav_pose": {
+        "latitude": 13.0061179,
+        "longitude": 80.2284987,
+        "altitude_agl_m": 123.58,
+        "yaw_deg": 59.681,
+        "pitch_deg": -54.571,
+        "roll_deg": 0.85
+      },
+      "true_latitude": 13.0060775,
+      "true_longitude": 80.2292835
+    },
+    {
+      "gcp_id": "GCP-12",
+      "label": "Kotturpuram Water Intake",
+      "pixel_u": 580,
+      "pixel_v": 560,
+      "uav_pose": {
+        "latitude": 13.0080004,
+        "longitude": 80.2315034,
+        "altitude_agl_m": 97.68,
+        "yaw_deg": 150.434,
+        "pitch_deg": -77.739,
+        "roll_deg": 0.345
+      },
+      "true_latitude": 13.0079861,
+      "true_longitude": 80.2318234
+    }
+  ]
+}
